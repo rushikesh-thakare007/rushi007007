@@ -21,6 +21,7 @@
 
 ## 📂 My Projects
 [View My CAD Projects](https://github.com/rushi007007/CAD-Project)
-  
+[View My SolidWorks Project](https://github.com/rushi007007/Metal-Cutting-MC)
+
 ## 📫 Contact
 - Email: rushikeshthakar66@gmail.com
