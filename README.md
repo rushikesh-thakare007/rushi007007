@@ -21,6 +21,7 @@
 
 ## 📂 My Projects
 [View My CAD Projects](https://github.com/rushi007007/CAD-Project)
+### ⚙️ SolidWorks Projects
 [View My SolidWorks Project](https://github.com/rushi007007/Metal-Cutting-MC)
 
 ## 📫 Contact
