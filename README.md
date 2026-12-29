@@ -22,7 +22,7 @@
 ## 📂 My Projects
 [View My CAD Projects](https://github.com/rushi007007/CAD-Project)
 ### ⚙️ SolidWorks Projects
-[View My SolidWorks Project](https://github.com/rushi007007/solidwork-project)
+[View My SolidWorks Project](https://github.com/rushi007007/SolidWorks-Projects)
 
 ## 📫 Contact
 - Email: rushikeshthakar66@gmail.com
