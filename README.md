@@ -20,12 +20,7 @@
 - SolidWorks Certification
 
 ## 📂 My Projects
-## 1. Gear Design
-- Software: SolidWorks
-- Type: 3D Mechanical Design
-## 2. Mechanical Assembly
-- Software: CATIA
-- Type: Assembly Design
+[View My CAD Projects](https://github.com/rushi007007/CAD-Project)
   
 ## 📫 Contact
 - Email: rushikeshthakar66@gmail.com
