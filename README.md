@@ -1,16 +1,31 @@
 # Hi, I'm Rushikesh 👋
 
 ## ⚙️ About Me
-I am a Mechanical Engineering Student.
+- Mechanical Engineering Student
+- Interested in Mechanical Design
 
-## 🛠️ My CAD Skills
+## 🎓 Education
+- Mechanical Engineering
+
+## 🛠️ CAD Skills
 - SolidWorks
-- Autodesk
-- Fusion
+- Autodesk Fusion
 - CATIA
 
-## 🔧 My Interests
-- 3D Modelling
-- Mechanical Design
-- Engineering Drawing
-- Assembly Design
+## 💼 Experience
+- Mechanical Design Internship — 3 Months
+
+## 🏆 Certifications
+- CAD Certification
+- SolidWorks Certification
+
+## 📂 My Projects
+## 1. Gear Design
+- Software: SolidWorks
+- Type: 3D Mechanical Design
+## 2. Mechanical Assembly
+- Software: CATIA
+- Type: Assembly Design
+  
+## 📫 Contact
+- Email: rushikeshthakar66@gmail.com
